@@ -1,0 +1,14 @@
+{
+  "name": "fintech-fase4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Visão geral da Fintech — atividade FIAP Fase 4",
+  "scripts": {
+    "build": "tailwindcss -i ./css/input.css -o ./css/style.css --minify",
+    "dev": "tailwindcss -i ./css/input.css -o ./css/style.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.1.10",
+    "@tailwindcss/cli": "4.1.10"
+  }
+}
