@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Identidade visual do Figma. */
+@theme {
+  --font-sans: Inter, Arial, sans-serif;
+  --color-salvia: #ccd5ae;
+  --color-lima: #e9edc9;
+  --color-creme: #fefae0;
+  --color-areia: #faedcd;
+  --color-caramelo: #d4a373;
+  --color-oliva: #66734f;
+  --color-tinta: #343a32;
+  --color-muted: #676d60;
+  --color-linha: #e5e4d5;
+}
+
+@layer base {
+  a:focus-visible { outline: 2px solid var(--color-oliva); outline-offset: 3px; }
+  progress { appearance: none; }
+  progress::-webkit-progress-bar { background: var(--color-lima); border-radius: 9999px; }
+  progress::-webkit-progress-value { background: var(--color-oliva); border-radius: 9999px; }
+  progress::-moz-progress-bar { background: var(--color-oliva); border-radius: 9999px; }
+}
